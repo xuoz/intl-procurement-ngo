@@ -1,0 +1,21 @@
+{
+  "name": "intl-procurement-ngo",
+  "owner": {
+    "name": "xuoz"
+  },
+  "metadata": {
+    "description": "国際機関調達（UNGM/世界銀行/ADB/JICA等）からの受託と、国際NGO・現地NGOとの協働・コンソーシアム組成を一気通貫で設計・審査・提案支援するスキル",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "intl-procurement-and-ngo",
+      "description": "International organization procurement (UNGM, UNPP, World Bank STEP, MDBs, JICA, MOFA) & INGO/local NGO consortium, safeguarding (PSEAH/HACT), and QCBS proposal strategy skill.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/intl-procurement-and-ngo"
+      ]
+    }
+  ]
+}
